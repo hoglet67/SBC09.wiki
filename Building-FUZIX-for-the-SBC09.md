@@ -4,6 +4,8 @@ FUZIX for the SBC09 comprises:
 - a disk image that is written directly to an SD Card
 - a ROM image that is programmed into FLASH
 
+Most of the porting work was done by Dominic Beesley (thanks!)
+
 # Dependencies
 
 You'll first need to follow the instructions in [[Building BBC BASIC for the SBC09]]:
@@ -36,7 +38,9 @@ This needs to be written directly to an SD Card
 ```
 dd if=Images/sbc09/filesys.img of=/dev/sdcard
 ```
-Replace /dev/sdcard with the device file of the SD Card, and make sure it's unmounted!
+Replace /dev/sdcard with the actual device file of the SD Card (e.g. /dev/sdc1) and make sure it's unmounted!
+
+ALL DATA ON THE SD CARD WILL BE LOST
 
 # Building the FUZIX SBC09 Boot ROM
 
@@ -117,7 +121,32 @@ Enter new time:
 login: root
 
 Welcome to FUZIX.
-# 
+# /usr/games/advent
+
+Do you want to restore a saved game? (Y/N) n
+Welcome to adventure!!  Would you like instructions?
+>yes
+Somewhere nearby is Colossal Cave, where others have found fortunes in
+treasure and gold, though it is rumored that some who enter are never seen
+again.  Magic is said to work in the cave.  I will be your eyes and hands.
+Direct me with commands of 1 or 2 words.  I should warn you that I look at
+only the first five letters of each word, so you'll have to enter
+
+"Northeast" as "ne" to distinguish it from "North".  (Should you get stuck,
+type "help" for some general hints).
+
+This program was originally developed by Willie Crowther. Most of the
+features of the current program were added by Don Woods.  This version,
+written in BDS 8080 C was adapted by Jay R. Jaeger and was later ported to
+MSC V5.1 on the IBM/PC by Bob Withers and then to Fuzix by Alan Cox.
+
+You are inside a building, a well house for a large spring.
+
+There are some keys on the ground here.
+There is a shiny brass lamp nearby.
+There is tasty food here.
+There is a bottle of water here.
+>
 ```
 The default root password is blank.
 
