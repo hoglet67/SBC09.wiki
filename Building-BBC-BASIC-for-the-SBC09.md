@@ -117,14 +117,15 @@ The contents of the rest of the ROM do not matter.
 
 # Testing
 
-The jumpers are used as follows:
-* 
-
-Jumper 
-
 Put the ROM and sdcard into the SBC09.
 
 Connect a terminal to the serial port at 115200 baud, with RTS/CTS flow control.
+
+The jumpers are used as follows:
+* J1 - if fitted, enable the MMU
+* J2 - if fitted, MMU uses 8KB blocks, else MMU uses 16MB blocks
+
+Currently BBC BASIC doesn't make any use of the MMU, but will work with it enabled or disabled.
 
 Power on, and you should see:
 ```
