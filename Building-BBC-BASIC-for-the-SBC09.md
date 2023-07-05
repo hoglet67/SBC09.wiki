@@ -2,9 +2,11 @@
 
 The development work on the 6809 BBC BASIC was done by Dominic Beesley (thanks!)
 
+This guide assumed a Linux machine is used for the build.
+
 # Dependencies
 
-The following dependencies can be installed with apt:
+The following dependencies can be installed with your package manager (e.g. apt-get install xxx):
 * git
 * make
 * perl
