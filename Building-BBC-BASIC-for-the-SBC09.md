@@ -1,3 +1,7 @@
+# Introduction
+
+The development work on the 6809 BBC BASIC was done by Dominic Beesley (thanks!)
+
 # Dependencies
 
 The following dependencies can be installed with apt:
