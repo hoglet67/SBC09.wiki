@@ -95,10 +95,10 @@ total 7940
 -rw-rw-r-- 1 dmb dmb 1232033 Jul  5 18:11 SBC6809BAS.lst
 -rw-rw-r-- 1 dmb dmb   81552 Jul  5 18:11 SBC6809BAS.sym
 ```
-The versions without the _68681 prefix are for the Jeff Trantor 6809 board, so ingore these.
+The versions without the _68681 prefix are for the Jeff Trantor 6809 board, so can be ignored.
 
 The .BIN files are 32KB ROM images:
-* SBC6809BAS_68681.BIN is build for the 6809 CPU
+* SBC6809BAS_68681.BIN is built for the 6809 CPU
 * SBC6309EBAS_68681.BIN is built for the 6309 CPU and defaults to Emulation mode
 * SBC6309NBAS_68681.BIN is built for the 6309 CPU and defaults to Native mode
 
@@ -110,4 +110,3 @@ The SBC09 board supports several different size ROMs:
 In all cases the 32KB ROM image should be programmed at offset 0 within the ROM.
 
 The contents of the rest of the ROM do not matter.
-
