@@ -16,7 +16,7 @@ The following additional dependencies are needed for FUZIX, which can be install
 * lwtools
 * gcc6809
 
-# Building the FUZIX SBC09 Disk Image
+# Building the FUZIX SBC09 Kernel and Disk Image
 
 ```
 git clone https://github.com/hoglet67/FUZIX.git
@@ -42,8 +42,15 @@ Replace /dev/sdcard with the actual device file of the SD Card (e.g. /dev/sdc1) 
 
 ALL DATA ON THE SD CARD WILL BE LOST
 
+The Kernel (Kernel/fuzix.bin) is used in the boot ROM.
+
 # Building the FUZIX SBC09 Boot ROM
 
+The FUZIX boot ROM consists of:
+- a boot loader (at offset 16384 in the ROM)
+- the FUZIX kernel (at offset 32768 in the ROM)
+
+To build the boot loader:
 ```
 git clone https://github.com/hoglet67/sbc09
 cd sbc09
@@ -51,7 +58,7 @@ git checkout cpld
 cd fuzix-boot
 make
 ```
-This will create a 16KB boot ROM image:
+This will create a 16KB boot loader image:
 ```
 build/fuzix-boot.bin
 ```
@@ -63,7 +70,7 @@ The SBC09 board supports several different size ROMs:
 * SST39SF020A (256KB)
 * SST39SF040 (512KB)
 
-The 16K ROM image should be programmed at offset 16384 within the ROM.
+The 16K boot loader image should be programmed at offset 16384 within the ROM.
 
 The Fuzix Kernel now needs to be programmed at offset 32768 within the ROM:
 - the FUZIX Kernal can be found in the FUZIX repository at: Kernel/fuzix.bin
