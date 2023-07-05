@@ -84,6 +84,8 @@ This can be programmed at offset 0 in the ROM.
 
 # Testing
 
+FUZIX should run with either a 6809 or a 6309, and the J1/2/3 jumper positions do not matter.
+
 Put the ROM and sdcard into the SBC09.
 
 Connect a terminal to the serial port at 9600 baud.
@@ -157,3 +159,8 @@ There is a bottle of water here.
 ```
 The default root password is blank.
 
+Don't forget to run shutdown before powering off:
+```
+# shutdown
+Halted.
+```
