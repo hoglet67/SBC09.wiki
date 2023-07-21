@@ -1,3 +1,38 @@
+# Quick Start
+
+Thw quickest way to get started with SBC09 is with a 6-pin USB UART connected to Serial Port A.
+
+This can also be used to provide power.
+
+The initial jumper setup with depend of whether you have a 6x09 (none "E") or a 6x09E ("E") CPU.
+
+(the E marking indicates the CPU needs an external quadrature clock)
+
+If you have a "none E" CPU then fit ONLY the following jumpers
+* JP4 (connected to the IRQ side)
+* JP5/6/8 (this configures the board for a 6x09 CPU)
+* JP10 (this powers the board from Serial Port A)
+
+If you have a "E" CPU then fit ONLY the following jumpers
+* JP4 (connected to the IRQ side)
+* JP7 (this configures the board for a 6x09E CPU)
+* JP10 (this powers the board from Serial Port A)
+
+The firmware image contains two different operating systems:
+- Mini MOS / BBC BASIC
+- FUZIX
+
+The serial port settings are different for:
+- Mini MOS / BBC Basic: 115,200 baud, 8 bits, no parity, RTS/CTS flow control
+- FUZIX: 9,600 baud, 8 bits, no parity, no flow control
+
+By default the system will boot into Mini MOS / BBC BASIC
+
+To boot into FUZIX:
+- fit JP3
+- connect a micro SD card interface to the 6-pin SD card connector (J4)
+- install a micro SD card containing the FUZIX file system image
+
 # Link Reference
 
 ## Firmware configuration:
