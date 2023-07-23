@@ -1,6 +1,6 @@
 # Quick Start
 
-The quickest way to get started with SBC09 is with a 6-pin USB UART connected to Serial Port A. As well as being used to communicate with SBC09, this can be used to provide power.
+The quickest way to get started with SBC09 is using a Laptop + 6-pin USB UART connected to Serial Port A. As well as acting as a serial console, this can be used to provide power.
 
 The initial jumper setup depends on whether you are using a 6x09 (none "E") or a 6x09E ("E") CPU. (the E marking indicates the CPU needs an external quadrature clock)
 
