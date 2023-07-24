@@ -7,12 +7,12 @@ The initial jumper setup depends on whether you are using a 6x09 (none "E") or a
 If you have a "none E" CPU then fit ONLY the following jumpers:
 * JP4 (connected to the IRQ side)
 * JP5/6/8 (this configures the board for a 6x09 CPU)
-* JP10 (this powers the board from Serial Port A)
+* JP11 (this powers the board from Serial Port A)
 
 If you have a "E" CPU then fit ONLY the following jumpers:
 * JP4 (connected to the IRQ side)
 * JP7 (this configures the board for a 6x09E CPU)
-* JP10 (this powers the board from Serial Port A)
+* JP11 (this powers the board from Serial Port A)
 
 The default firmware image contains two different operating systems:
 - Mini MOS / BBC BASIC
@@ -73,8 +73,8 @@ Note: It's IMPORTANT to set these links correctly or the hardware may be damaged
 
 ## Power Supply Options:
 
-* JP10 - fit ONLY if the board is being powered from the 6-pin Serial Port A connector
-* JP11 - fit ONLY if the board is being powered from the 50-pin expansion bus connector
+* JP10 - fit ONLY if the board is being powered from the 50-pin expansion bus connector
+* JP11 - fit ONLY if the board is being powered from the 6-pin Serial Port A connector
 
 SBC09 Mini can be powered in three ways:
 - from the 4-pin MOLEX power connector
