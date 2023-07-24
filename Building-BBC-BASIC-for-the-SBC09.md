@@ -152,6 +152,7 @@ Copy and Paste it into the terminal then type RUN
 Press Esc to exit.
 
 Here's CLOCKSP, a standard BBc BASIC Benchmark:
+```
    10 REM > ClockSp 2.10
    20 REM Calculate CPU clock speed
    30 PRINT"BBC BASIC CPU Timing Program"
