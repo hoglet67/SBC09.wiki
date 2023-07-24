@@ -131,9 +131,11 @@ Currently BBC BASIC doesn't make any use of the MMU, but will work with it enabl
 
 Power on, and you should see:
 ```
-SBC6309N 8bc17dd
+SBC6309N f54a1aa
 
-> 
+MMU Enabled, 8KB block size
+
+>
 ```
 Here's a small test program that should flash the User LED:
 ```
