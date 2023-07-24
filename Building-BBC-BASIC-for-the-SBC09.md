@@ -42,6 +42,8 @@ Copyright (C) 2018 Ciaran Anscomb
 License: GNU GPL version 3 or later <http://www.gnu.org/licenses/gpl-3.0.html>.
 This is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
+```
+```
 $ asm6809 --help
 Usage: asm6809 [OPTION]... SOURCE-FILE...
 Assembles 6809/6309 source code.
