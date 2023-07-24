@@ -25,8 +25,8 @@ git checkout sbc09
 ```
 Now build the custom version of asm6809:
 ```
-cd tools/asm6809-2.9.1-dom-warn-error
-autoconf
+cd tools/asm6809-2.12-dom-warn-error
+autoreconf
 ./configure
 make
 sudo make install
@@ -37,8 +37,8 @@ This will install asm6809 to /usr/local/bin
 Check it's the correct version with the -R option:
 ```
 $ asm6809 --version
-asm6809 2.10
-Copyright (C) 2017 Ciaran Anscomb
+asm6809 2.12-DB rel, warn, error
+Copyright (C) 2018 Ciaran Anscomb
 License: GNU GPL version 3 or later <http://www.gnu.org/licenses/gpl-3.0.html>.
 This is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
@@ -61,6 +61,7 @@ Assembles 6809/6309 source code.
 
   -o, --output=FILE    set output filename
   -l, --listing=FILE   create listing file
+  -E, --exports=FILE   create exports table
   -s, --symbols=FILE   create symbol table
 
   -q, --quiet     don't warn about illegal (but working) code
