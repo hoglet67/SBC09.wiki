@@ -1,5 +1,7 @@
 # Introduction
 
+NOTE: this page is out of date and needs updating. There is no longer a seperate ROM image for FUZIX, as the FUZIX boot loader is now included in BBC BASIC.
+
 FUZIX for the SBC09 comprises:
 - a disk image that is written directly to an SD Card
 - a ROM image that is programmed into FLASH
