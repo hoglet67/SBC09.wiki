@@ -1,13 +1,13 @@
 # Introduction
 
-This section walks ou through creating the default ROM image for SBC09 that includes:
+This section walks ou through creating the combined ROM image for SBC09 that includes:
 - BBC BASIC (at offset 0x00000 in the ROM)
 - Mini MOS (at offset 0x04000 in the ROM)
 - FUZIX Kernel (at offset 0x8000 in the ROM)
 
-The development work on the 6809 BBC BASIC was done by Dominic Beesley (thanks!)
+The development work on the 6809 BBC BASIC and FUZIX was done by Dominic Beesley (thanks!)
 
-The FUZIX part is optional: if the FUZIX Kernel is found, then it will be included in the ROM. The FUZIX and beeb6809 directories need to be siblings in the directory hierarchy, as build process looks for the FUZIX Kernel in a particular place.
+The FUZIX part is optional: if the FUZIX Kernel is found, then it will be included in the ROM. The FUZIX and beeb6809 directories must be siblings in the same parent directory, otherwise the build process will not find the FUZIX Kernel.
 
 This guide assumed a Linux machine is used for the build.
 
