@@ -1,20 +1,15 @@
 # Introduction
 
-NOTE: this page is out of date and needs updating. There is no longer a seperate ROM image for FUZIX, as the FUZIX boot loader is now included in BBC BASIC.
-
 FUZIX for the SBC09 comprises:
 - a disk image that is written directly to an SD Card
-- a ROM image that is programmed into FLASH
+- a kernel image that is loaded from ROM
+- a boot loader that is part of the MiniMOS
 
 Most of the porting work was done by Dominic Beesley (thanks!)
 
 # Dependencies
 
-You'll first need to follow the instructions in [[Building BBC BASIC for the SBC09]]:
-* install the dependencies listed there
-* build asm6809 from the source provided in the beeb6809 project
-
-The following additional dependencies are needed for FUZIX, which can be installed with apt:
+The following dependencies are needed for FUZIX, which can be installed with apt:
 * lwtools
 * gcc6809
 
@@ -46,47 +41,16 @@ ALL DATA ON THE SD CARD WILL BE LOST
 
 The Kernel (Kernel/fuzix.bin) is used in the boot ROM.
 
-# Building the FUZIX SBC09 Boot ROM
+# Includind FUZIX in the Mini MOS/BBC BASIC
 
-The FUZIX boot ROM consists of:
-- a boot loader (at offset 16384 in the ROM)
-- the FUZIX kernel (at offset 32768 in the ROM)
+The Mini MOS now includes the FUZIX boot loader code (which runs if jumper JP3 is fitted).
 
-To build the boot loader:
-```
-git clone https://github.com/hoglet67/sbc09
-cd sbc09
-git checkout cpld
-cd fuzix-boot
-make
-```
-This will create a 16KB boot loader image:
-```
-build/fuzix-boot.bin
-```
+When the Mini MOS/BBC BASIC ROM image is built, as long as FUZIX and beeb6809 are checked out in the same directory. the the FUZIX kernel will be appended to ROM image.
 
-# Programming the Boot ROM and Kernel
-
-The SBC09 board supports several different size ROMs:
-* SST39SF010A (128KB)
-* SST39SF020A (256KB)
-* SST39SF040 (512KB)
-
-The 16K boot loader image should be programmed at offset 16384 within the ROM.
-
-The Fuzix Kernel now needs to be programmed at offset 32768 within the ROM:
-- the FUZIX Kernal can be found in the FUZIX repository at: Kernel/fuzix.bin
-
-Alternatively you can make a single ROM image that is correctly padded:
-```
-dd if=/dev/zero of=blank bs=16384 count=1
-cat blank build/fuzix-boot.bin ../../FUZIX/Kernel/fuzix.bin > FUZIX.BIN
-```
-This can be programmed at offset 0 in the ROM.
 
 # Testing
 
-FUZIX should run with either a 6809 or a 6309, and the J1/2/3 jumper positions do not matter.
+The Mini MOS will attempt to boot FUZIX if jumper J3 is fittes.  The J1/J2 jumper positions do not matter. FUZIX should run with either a 6809 or a 6309 processor.
 
 Put the ROM and sdcard into the SBC09.
 
