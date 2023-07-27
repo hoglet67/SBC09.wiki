@@ -41,7 +41,7 @@ ALL DATA ON THE SD CARD WILL BE LOST
 
 The Kernel (Kernel/fuzix.bin) is used in the boot ROM.
 
-# Includind FUZIX in the Mini MOS/BBC BASIC
+# Including FUZIX in the Mini MOS/BBC BASIC
 
 The Mini MOS now includes the FUZIX boot loader code (which runs if jumper JP3 is fitted).
 
