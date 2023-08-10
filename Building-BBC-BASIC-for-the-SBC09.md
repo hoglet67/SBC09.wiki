@@ -137,7 +137,7 @@ Connect a terminal to the serial port at 115200 baud, with RTS/CTS flow control.
 
 The jumpers are used as follows:
 * J1 - if fitted, enable the MMU
-* J2 - if fitted, MMU uses 8KB blocks, else MMU uses 16MB blocks
+* J2 - if fitted, MMU uses 8KB blocks, else MMU uses 16KB blocks
 
 Currently BBC BASIC doesn't make any use of the MMU, but will work with it enabled or disabled.
 
