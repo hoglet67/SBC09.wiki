@@ -20,7 +20,7 @@ The following dependencies can be installed with your package manager (e.g. apt-
 * autoconf
 * gcc
 
-If you want to include support for FUZIX, you must complete the FUZIX build steps as well, before continuing. See [[Building BBC BASIC for the SBC09]] for detailed instructions.
+If you want to include support for FUZIX, you must complete the FUZIX build steps as well, before continuing. See [[Building FUZIX for the SBC09]] for detailed instructions.
 
 # Building BBC BASIC for the SBC09
 
