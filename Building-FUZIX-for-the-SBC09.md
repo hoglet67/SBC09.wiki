@@ -54,7 +54,7 @@ The Mini MOS will attempt to boot FUZIX if jumper J3 is fittes.  The J1/J2 jumpe
 
 Put the ROM and sdcard into the SBC09.
 
-Connect a terminal to the serial port at 9600 baud.
+Connect a terminal to the serial port at 115200 baud.
 
 Power on, and you should see:
 ```
