@@ -56,7 +56,7 @@ Connect a terminal to the serial port at 115200 baud.
 
 Power on, and you should see:
 ```
-FUZIX Boot Rom for SBC09
+FUZIX BOOT ROM FOR SBC09
 
 Copying Kernel Image from ROM to RAM
 
@@ -70,23 +70,21 @@ Copyright (c) 2014-2022 Alan Cox <alan@etchedpixels.co.uk>
 Devboot
 Bitter+SBC09 platform Copyright (c) 2022 Dominic Beesley
 512kB total RAM, 448kB available to processes (15 processes max)
-Enabling interrupts ...�ok.
-SD drive 0: hda: hda1 
-Mounting root fs (root_dev=1, ro): fp->s_mounted=0x31C6, fp->s_isize=0x0100, fp->s_fsize=0x3000
+Enabling interrupts ... ok.
+SD drive 0: hda: hda1 hda2 
+Mounting root fs (root_dev=1, ro): fp->s_mounted=0x31C6, fp->s_isize=0x0100, fp->s_fsize=0xFFFF
 OK
 Starting /init
 2 buffers reclaimed from discard
-init version 0.9.0ac#1
+init version 0.9.1
 Checking root file system.
-Current date is Sun 2022-12-18
+Current date is Sun 2025-08-31
 Enter new date: 
-Invalid date.
-Enter new date: 
-Current time is 17:18:47
+Current time is 10:20:33
 Enter new time: 
 
  ^ ^
- n n   Fuzix 0.3.1
+ n n   Fuzix 0.5
  >@<
        Welcome to Fuzix
  m m
